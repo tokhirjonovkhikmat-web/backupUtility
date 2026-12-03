@@ -1,0 +1,3 @@
+# Build the Windows executable on Windows (Python 3.10+)
+-r requirements.txt
+pyinstaller>=6.0,<7.0
